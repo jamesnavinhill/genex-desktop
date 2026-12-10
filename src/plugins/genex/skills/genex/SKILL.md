@@ -67,10 +67,10 @@ refuses for too few credits keeps its card in Studio, which says so and offers G
 Make it. So never relay the balance, price or refill date, and never retry: add at most one short
 sentence saying what waits for credits, and carry on.
 
-<!-- upstream https://genex.games/SKILL.md v1.46.5 sha256 f9987cc09ec5fa25fadc4824152599ad2e5884c569fdda095e36401b89f3cf1d -->
+<!-- upstream https://genex.games/SKILL.md v1.46.7 sha256 a785b005e8188c8f31ed51d3c2d1a963f8e54a3ef0b14e284858fc326504eb28 -->
 ---
 name: genex
-version: 1.46.5
+version: 1.46.7
 description: >-
   Game-dev asset generation for your agent: 3D models (segment/rig/animate), images, video,
   textures, sound effects, music, voice, and rigged characters - generated from
